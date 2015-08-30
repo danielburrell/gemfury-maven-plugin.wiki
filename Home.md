@@ -1,4 +1,4 @@
-gemfury is a maven plugin for publishing private artifacts to gemfury repository.
+Gemfury is a maven plugin for publishing private artifacts to gemfury repository during the deploy phase.
 
 #Quickstart
 
