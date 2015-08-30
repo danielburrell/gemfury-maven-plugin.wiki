@@ -30,6 +30,8 @@ Add the plugin to your maven pom.
 
 Run the deploy goal like you normally would.
 
+All done!
+
 
 # Developer Guide
-The [developer guide](Developer-Guide) explains how to setup the developer environment and how to publish artifacts to the central repository.
+The [developer guide](Developer-Guide) explains (to contributors) how to setup the environment for development and how to deploy this plugin itself to nexus repository.
