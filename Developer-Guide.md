@@ -77,7 +77,7 @@ and add it to the windows PATH variable so that running the version check above 
 Ensure that your changes have been committed to Git in full, with a -SNAPSHOT tag. In the event of a build failure in the instructions below, delete the backup, set the -SNAPSHOT to be what it was, recommit and retry.
 
 ## Publishing
-At the git shell, cd into the project directory (workspace\application) and execute the following commands (accepting all the defaults by pressing enter when prompted):
+At the git shell, cd into the project directory (workspace\gemfury) and execute the following commands (accepting all the defaults by pressing enter when prompted):
 
 ```
 mvn clean deploy
