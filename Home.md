@@ -33,5 +33,7 @@ Run the deploy goal like you normally would.
 All done!
 
 
+***
+
 # Developer Guide
 The [developer guide](Developer-Guide) explains (to contributors) how to setup the environment for development and how to deploy this plugin itself to nexus repository.
